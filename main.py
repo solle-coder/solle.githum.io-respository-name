@@ -1,28 +1,4 @@
-from bakery import assert_equal
-from drafter import *
-from dataclasses import dataclass
-import math
-from matplotlib import pyplot
 
-set_website_title("Calculator")
-set_site_information(
-    author="Sanmi Olle",
-    description="Complete basic equations and expand beyond it.",
-    sources="Thanks to the Drafter docs and years of experience from friends and instructors",
-    planning=["plan.pdf", "design.pdf"],
-    links=["https://github.com/solle-coder/solle.githum.io-respository-name"]
-)
-
-hide_debug_information()
-set_website_framed(False)
-
-@dataclass
-class Calculation:
-    expression: str
-    answer: float
-    category: str
-    
-@dataclass
 class Settings:
     degree_mode:bool
     show_grid: bool
