@@ -10,7 +10,7 @@ set_site_information(
     author="Sanmi Olle",
     description="Complete basic equations and expand beyond it.",
     sources="Thanks to the Drafter docs and years of experience from friends and instructors",
-    planning=["plan.pdf", "design.pdf", "LLM Conversation Calculator Sanmi Olle.pdf", "feedback.pdf", "update.pdf"],
+    planning=["plan.pdf", "design.pdf", "LLM Conversation Calculator Sanmi Olle.pdf"],
     links=["https://github.com/solle-coder/solle.githum.io-respository-name"]
 )
 
@@ -279,7 +279,7 @@ def algebra(state: State) -> Page:
         Header("Algebra Calculator"),
         "Current Section: " + state.current_page + "\n",
         "This section of the calculator can help solve equations such as linear or quadratic. It can also help solve equation and obtain values for the give variable",
-        "\nSelect equation type: Linear (ax + b) or Quadratic (ax^2 + bx + c)",
+        "\nSelect equation type: Linear (ax + b) or Quadratic (ax^2 + bx + c). If you select Linear, enter c as 0",
         SelectBox("equation", ["Linear", "Quadratic"]),
         "\nEnter a value",
         TextBox("coefficient_a"),
