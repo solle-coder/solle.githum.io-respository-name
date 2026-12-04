@@ -10,7 +10,7 @@ set_site_information(
     author="Sanmi Olle",
     description="Complete basic equations and expand beyond it.",
     sources="Thanks to the Drafter docs and years of experience from friends and instructors",
-    planning=["plan.pdf", "design.pdf", "LLM Conversation Calculator Sanmi Olle.pdf"],
+    planning=["plan.pdf", "design.pdf", "LLM Conversation Calculator Sanmi Olle.pdf", "feedback.pdf", "update.pdf"],
     links=["https://github.com/solle-coder/solle.githum.io-respository-name"]
 )
 
